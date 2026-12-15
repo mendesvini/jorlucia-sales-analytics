@@ -1,0 +1,1 @@
+Projeto de análise de dados desenvolvido para a Jorlúcia Joias, utilizando Python para coleta de dados via Web Scraping e Excel para tratamento, organização e visualização das informações. O projeto contempla indicadores de vendas por vendedor, ticket médio e levantamento de estoque, com foco no apoio à tomada de decisões.
